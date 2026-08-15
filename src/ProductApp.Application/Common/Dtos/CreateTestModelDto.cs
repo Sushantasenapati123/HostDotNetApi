@@ -17,5 +17,6 @@ namespace ProductApp.Application.Common.Dtos
         public int Stock { get; set; }
 
         public string? CreatedBy { get; set; }
+        public string? DocumentPath { get; set; }
     }
 }

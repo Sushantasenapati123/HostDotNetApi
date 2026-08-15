@@ -52,9 +52,8 @@ app.UseDeveloperExceptionPage();
 // app.UseHttpsRedirection();
 
 app.UseCors("CorsPolicy");
-
+app.UseStaticFiles();
 app.UseAuthorization();
-
 app.MapControllers();
 
 app.Run();

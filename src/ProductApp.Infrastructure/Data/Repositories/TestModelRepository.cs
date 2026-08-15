@@ -51,6 +51,7 @@ namespace ProductApp.Infrastructure.Data.Repositories
             parameters.Add("@Price", entity.Price);
             parameters.Add("@Stock", entity.Stock);
             parameters.Add("@CreatedBy", entity.CreatedBy);
+            parameters.Add("@documentpath", entity.DocumentPath);
 
             return await connection.ExecuteScalarAsync<int>(
                 "USP_Test_tbl",
@@ -69,6 +70,7 @@ namespace ProductApp.Infrastructure.Data.Repositories
             parameters.Add("@Price", entity.Price);
             parameters.Add("@Stock", entity.Stock);
             parameters.Add("@CreatedBy", entity.CreatedBy);
+            parameters.Add("@documentpath", entity.DocumentPath);
 
             var result = await connection.QueryFirstOrDefaultAsync<TestModel>(
                 "USP_Test_tbl",
