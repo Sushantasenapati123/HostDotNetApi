@@ -38,7 +38,8 @@ namespace ProductApp.Application.Services
                 Description = dto.Description,
                 Price = dto.Price,
                 Stock = dto.Stock,
-                CreatedBy = dto.CreatedBy
+                CreatedBy = dto.CreatedBy,
+                DocumentPath = dto.DocumentPath
             };
 
             var generatedId = await _repository.AddAsync(entity);
@@ -56,7 +57,8 @@ namespace ProductApp.Application.Services
                 Description = dto.Description,
                 Price = dto.Price,
                 Stock = dto.Stock,
-                CreatedBy = dto.CreatedBy
+                CreatedBy = dto.CreatedBy,
+                DocumentPath = dto.DocumentPath
             };
 
             return await _repository.UpdateAsync(entity);
@@ -77,6 +79,7 @@ namespace ProductApp.Application.Services
                 Price = entity.Price,
                 Stock = entity.Stock,
                 CreatedBy = entity.CreatedBy,
+                DocumentPath = entity.DocumentPath,
                 CreatedDate = entity.CreatedDate,
                 UpdatedDate = entity.UpdatedDate
             };

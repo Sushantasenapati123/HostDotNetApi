@@ -10,6 +10,7 @@ namespace ProductApp.Application.Common.Dtos
         public decimal Price { get; set; }
         public int Stock { get; set; }
         public string? CreatedBy { get; set; }
+        public string? DocumentPath { get; set; }
         public DateTime CreatedDate { get; set; }
         public DateTime? UpdatedDate { get; set; }
     }
