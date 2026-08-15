@@ -51,7 +51,7 @@ namespace ProductApp.API.Controllers
             string? documentPath = null;
             if (request.File != null && request.File.Length > 0)
             {
-                var uploadDir = Path.Combine(Directory.GetCurrentDirectory(), "wwwroot", "File", "Product");
+                var uploadDir = Path.Combine(Directory.GetCurrentDirectory(),"File", "Product");
                 if (!Directory.Exists(uploadDir))
                 {
                     Directory.CreateDirectory(uploadDir);
